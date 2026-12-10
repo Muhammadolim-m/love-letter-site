@@ -69,4 +69,4 @@ export const SURPRISE_CONTENT = {
  * Optional: put a path like "/music/song.mp3" to play your own audio file.
  * Leave empty ("") to use the built-in soft ambient piano synthesizer.
  */
-export const MUSIC_URL = "";
+export const MUSIC_URL = "/music/kel-yashaylik.mp3";
