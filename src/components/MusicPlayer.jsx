@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from "react";
 import { Music, Pause, Play } from "lucide-react";
 import { MUSIC_URL } from "../data/letterData";
 
@@ -10,7 +10,7 @@ const CHORDS = [
   [130.81, 196.0, 220.0, 261.63],
 ];
 
-export default function MusicPlayer() {
+const MusicPlayer = forwardRef(function MusicPlayer(_props, ref) {
   const [isPlaying, setIsPlaying] = useState(false);
   const audioRef = useRef(null);
   const ctxRef = useRef(null);
@@ -71,14 +71,30 @@ export default function MusicPlayer() {
     timerRef.current = setInterval(triggerNext, 3800);
   };
 
+  const startPlayback = async () => {
+    if (isPlaying) return;
+    if (MUSIC_URL && audioRef.current) {
+      try {
+        audioRef.current.volume = 0.75;
+        await audioRef.current.play();
+        setIsPlaying(true);
+      } catch {
+        setIsPlaying(false);
+      }
+      return;
+    }
+
+    await startSynth();
+    setIsPlaying(true);
+  };
+
   const togglePlayback = async () => {
     if (MUSIC_URL && audioRef.current) {
       if (isPlaying) {
         audioRef.current.pause();
         setIsPlaying(false);
       } else {
-        await audioRef.current.play();
-        setIsPlaying(true);
+        await startPlayback();
       }
       return;
     }
@@ -92,6 +108,14 @@ export default function MusicPlayer() {
     }
   };
 
+  useImperativeHandle(ref, () => ({
+    startIfIdle: () => {
+      if (!isPlaying) {
+        startPlayback();
+      }
+    },
+  }));
+
   useEffect(() => {
     return () => {
       stopSynth();
@@ -103,7 +127,17 @@ export default function MusicPlayer() {
 
   return (
     <>
-      {MUSIC_URL ? <audio ref={audioRef} src={MUSIC_URL} loop /> : null}
+      {MUSIC_URL ? (
+        <audio
+          ref={audioRef}
+          src={MUSIC_URL}
+          loop
+          playsInline
+          preload="auto"
+          onPlay={() => setIsPlaying(true)}
+          onPause={() => setIsPlaying(false)}
+        />
+      ) : null}
       <button
         type="button"
         className={`music-toggle ${isPlaying ? "is-playing" : ""}`}
@@ -121,4 +155,6 @@ export default function MusicPlayer() {
       </button>
     </>
   );
-}
+});
+
+export default MusicPlayer;

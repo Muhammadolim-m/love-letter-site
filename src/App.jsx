@@ -12,6 +12,7 @@ export default function App() {
   const [isLoading, setIsLoading] = useState(true);
   const [isOpening, setIsOpening] = useState(false);
   const letterSectionRef = useRef(null);
+  const musicPlayerRef = useRef(null);
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -22,6 +23,7 @@ export default function App() {
 
   const handleOpenLetter = () => {
     setIsOpening(true);
+    musicPlayerRef.current?.startIfIdle();
     setTimeout(() => {
       letterSectionRef.current?.scrollIntoView({ behavior: "smooth" });
       setIsOpening(false);
@@ -33,7 +35,7 @@ export default function App() {
       <RomanticLoader isVisible={isLoading} />
       <CustomCursor />
       <FloatingParticles />
-      <MusicPlayer />
+      <MusicPlayer ref={musicPlayerRef} />
 
       <main className="app-shell">
         <HeroScreen onOpenLetter={handleOpenLetter} isOpening={isOpening} />
