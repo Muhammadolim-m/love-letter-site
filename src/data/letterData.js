@@ -11,13 +11,13 @@ Men uchun muhimi — yoningda o‘zimni qanday his qilishim. Sen bilan gaplashis
 Senga balandparvoz va’dalar bermoqchi emasman. Shunchaki bilishingni xohlayman: sen men uchun juda qadrlisan va hayotimda borligingdan chin dildan minnatdorman.`;
 
 export const LETTER_META = {
-  salutation: "Sening uchun,",
+  salutation: "Shodiya,",
   signature: "Samimiyat bilan.",
   dateLabel: "Har doim yodimda",
 };
 
 export const HERO_CONTENT = {
-  eyebrow: "A Quiet Digital Keepsake",
+  eyebrow: "For Shodiya",
   title: "Something Special For You...",
   subtitle: "Some feelings are meant to be kept in a place that never fades.",
   cta: "Open My Letter ❤️",
@@ -61,7 +61,7 @@ export const SURPRISE_CONTENT = {
   eyebrow: "One Last Thing",
   title: "You Are My Favorite Quiet Place",
   message:
-    "Hayotimda borliging uchun rahmat. Bu sahifa shunchaki kichik bir esdalik — lekin senga bo‘lgan hurmatim va mehrim har doim shunday samimiy bo‘lib qoladi.",
+    "Shodiya, hayotimda borliging uchun rahmat. Bu sahifa shunchaki kichik bir esdalik — lekin senga bo‘lgan hurmatim va mehrim har doim shunday samimiy bo‘lib qoladi.",
   badge: "With all my heart",
 };
 
