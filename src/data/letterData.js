@@ -2,18 +2,18 @@
  * Edit this single variable to customize the entire love letter.
  * Line breaks (\n\n) create new paragraphs.
  */
-export const LOVE_LETTER_TEXT = `Sen haqingda o‘ylaganimda, birinchi bo‘lib xayolimga sokinlik keladi. Hamma narsa shoshilib turgan dunyoda sening borliging, nigohingdagi xotirjamlik va o‘zingga xos tabiiyliging odamga boshqacha bir halovat beradi.
+export const LOVE_LETTER_TEXT = `To‘g‘risi, buni qanday boshlashni ham ancha o‘yladim. Odatda bunaqa gaplarni yozish menga oson emas, bir narsa yozaman-da, keyin o‘chirib tashlayman. Lekin hozir kech bo‘lib qolgan, hamma joy jim, shuning uchun borini shunchaki yozib qo‘ya qoldim.
 
-Senga qaraganimda so‘zlar ko‘pincha ortiqchadek tuyuladi. Chunki sendagi go‘zallik shunchaki ko‘rinishda emas, balki o‘zingni tutishingda, oddiygina qarashingda ham sezilib turadigan ichki uyg‘unlikda. Shu jihatdan sen boshqalarga o‘xshamaysan — e’tiborni tortishga urinmaysan, lekin baribir hamma fikrim senga borib taqalaveradi.
+Shodiya, sen bilan gaplashganimda yoki shunchaki rasmingga qaraganimda odam o‘zini negadir xotirjam his qiladi. Buni tushuntirish qiyin. Sen o‘zingni boshqacha tutishga ham urinmaysan, lekin baribir kayfiyating, qarashing darrov seziladi. Ba’zida oddiy narsalar haqida gaplashib o‘tirganimizda ham kunim yaxshi o‘tganini his qilaman.
 
-Men uchun muhimi — yoningda o‘zimni qanday his qilishim. Sen bilan gaplashish ham, shunchaki jim turish ham yoqimli. Hayotimga kirib kelganingdan beri oddiy kunlarning ham mazmuni o‘zgardi, mayda narsalardan ham iliqlik topadigan bo‘ldim.
+Bir necha marta senga shuni oddiy qilib aytmoqchi bo‘lganman, lekin har safar yo vaqti bo‘lmadi, yo o‘zim tortindim. Shunchaki, sen menga juda yoqasan. Yoningda odam o‘zini qulay sezadi, ortiqcha gap yoki soxta narsa kerak bo‘lmaydi.
 
-Senga balandparvoz va’dalar bermoqchi emasman. Shunchaki bilishingni xohlayman: sen men uchun juda qadrlisan va hayotimda borligingdan chin dildan minnatdorman.`;
+Katta va’dalar berib, chiroyli gaplar terib o‘tirmoqchi emasman. Shunchaki bilishingni xohladim: men uchun oddiy tanish emassan. Shu xatni o‘qib jilmayib qo‘ysang, menga shuning o‘zi yetadi.`;
 
 export const LETTER_META = {
   salutation: "Shodiya,",
-  signature: "Samimiyat bilan.",
-  dateLabel: "Har doim yodimda",
+  signature: "O‘zimdan.",
+  dateLabel: "Kechasi yozildi",
 };
 
 export const HERO_CONTENT = {
@@ -59,10 +59,10 @@ export const MEMORIES = [
 
 export const SURPRISE_CONTENT = {
   eyebrow: "One Last Thing",
-  title: "You Are My Favorite Quiet Place",
+  title: "Glad You Read This Far",
   message:
-    "Shodiya, hayotimda borliging uchun rahmat. Bu sahifa shunchaki kichik bir esdalik — lekin senga bo‘lgan hurmatim va mehrim har doim shunday samimiy bo‘lib qoladi.",
-  badge: "With all my heart",
+    "Shodiya, buni shunchaki ko‘nglimdagini yashirib yurmaslik uchun yozdim. Qolganini esa vaqt ko‘rsatadi.",
+  badge: "For Shodiya",
 };
 
 /**
