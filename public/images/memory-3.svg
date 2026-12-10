@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="800" y1="0" x2="0" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0608"/>
+      <stop offset="50%" stop-color="#2e0a14"/>
+      <stop offset="100%" stop-color="#4b1322"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="50%" cy="45%" r="42%">
+      <stop offset="0%" stop-color="#fdf6ee" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#fdf6ee" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg3)"/>
+  <circle cx="400" cy="430" r="320" fill="url(#glow3)"/>
+  <rect x="210" y="210" width="380" height="440" rx="190" stroke="#f3b8c6" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="235" y="235" width="330" height="390" rx="165" stroke="#fdf6ee" stroke-opacity="0.14" stroke-width="1"/>
+  <path d="M320 430C350 390 450 390 480 430" stroke="#fdf6ee" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="400" cy="365" r="5" fill="#f3b8c6" fill-opacity="0.7"/>
+  <text x="400" y="720" text-anchor="middle" fill="#fdf6ee" fill-opacity="0.72" font-family="Georgia, serif" font-style="italic" font-size="30">Unspoken Words</text>
+  <text x="400" y="765" text-anchor="middle" fill="#f3b8c6" fill-opacity="0.5" font-family="sans-serif" letter-spacing="6" font-size="14">REPLACE WITH YOUR PHOTO</text>
+</svg>
